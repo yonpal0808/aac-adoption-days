@@ -7,14 +7,13 @@
 
 ## 폴더 구조
 
-```
 aac-adoption-days/
 ├── AAC_adoption_days.ipynb
 ├── data/
 │   └── aac_intakes_outcomes.csv.gz   (압축 풀지 말 것)
 ├── requirements.txt
 └── README.md
-```
+
 
 ## 실행 방법 (Colab)
 
